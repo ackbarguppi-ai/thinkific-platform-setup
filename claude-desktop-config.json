@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "thinkific": {
+      "command": "npx",
+      "args": ["-y", "@ackbarguppi-ai/thinkific-mcp@latest"],
+      "env": {
+        "THINKIFIC_API_TOKEN": "${THINKIFIC_API_TOKEN}",
+        "THINKIFIC_SUBDOMAIN": "${THINKIFIC_SUBDOMAIN}"
+      }
+    }
+  }
+}
